@@ -1,0 +1,17 @@
+{
+    "name": "local-veggies",
+    "version": "1.0.0",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "seed": "node supabase/seed.js",
+        "backup": "node supabase/backup.js",
+        "restore": "node supabase/restore.js"
+    },
+    "dependencies": {
+        "@supabase/supabase-js": "^2.121.0",
+        "bcryptjs": "^3.0.3",
+        "dotenv": "^18.0.10",
+        "express": "^5.1.0"
+    }
+}
